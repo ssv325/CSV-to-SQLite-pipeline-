@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+P001,Wireless Mouse,Accessories,19.9
+P002,Mechanical Keyboard,Accessories,64.5
+P003,USB-C Hub,Accessories,29.0
+P004,27-inch Monitor,Displays,189.0
+P005,24-inch Monitor,Displays,129.0
+P006,Laptop Stand,Furniture,34.9
+P007,Desk Lamp,Furniture,22.5
+P008,Webcam HD,Video,49.9
+P009,Headset,Audio,59.0
+P010,Bluetooth Speaker,Audio,39.9

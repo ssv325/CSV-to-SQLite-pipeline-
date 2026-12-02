@@ -1,0 +1,116 @@
+order_id,customer,product_id,quantity,order_date,country
+ORD-1105,Ioana Dumitru,P007,4,2025-06-13,Germany
+ORD-1038,Paul Stan,P004,4,20.10.2025,Germany
+ORD-1003,Maria Popescu,P007,2,2025-02-18,Romania
+ORD-1082,Ana Pop,P003,4,2025-02-16,France
+ORD-1026,Radu Toma,,1,2025-01-19,Romania
+ORD-1019,Elena Radu,P005,5,2025-05-23,Italy
+ORD-1045,Maria Popescu,P003,2,2025-01-09,Germany
+ORD-1023,Sara Cojocaru,P003,6,2025-11-24,spain
+ORD-1042,Ana Pop,P003,5,26/08/2025,Germany
+ORD-1080,Elena Radu,P003,4,2025-01-09,France
+ORD-1059,Elena Radu,P005,,2025-12-04,Italy
+ORD-1030,Paul Stan,P002,4,06/12/2025,France
+ORD-1003,Maria Popescu,P007,2,2025-02-18,Romania
+ORD-1103,Ioana Dumitru,P009,6,08/06/2025,Romania
+ORD-1020,Maria Popescu,P999,2,2025-02-06,Germany
+ORD-1040,Vlad Marin,P004,4,2025-11-11,Germany
+ORD-1077,Paul Stan,P007,2,03/01/2025,Romania
+,Radu Toma,P001,1,2025-01-02,Germany
+ORD-1057,Paul Stan,P008,6,2025-04-14,Romania
+ORD-1049,Vlad Marin,P001,5,25.01.2025,Germany
+ORD-1005,Radu Toma,P010,1,02/04/2025,Italy
+ORD-1001,Elena Radu,P006,6,03.01.2025,Italy
+ORD-1073,Paul Stan,P005,3,2025-01-01,Romania
+ORD-1088,Elena Radu,P009,5,27.10.2025,Spain
+ORD-1015,,P002,6,22.10.2025,France
+ORD-1106,Ana Pop,P006,3,04 Jul 2025,France
+ORD-1028,Elena Radu,P007,,12/10/2025,France
+ORD-1050,Elena Radu,P003,5,04/12/2025,Italy
+ORD-1008,Sara Cojocaru,P002,5,2025-01-20,Romania
+ORD-1069,Ioana Dumitru,P002,4,11 Jan 2025,Romania
+ORD-1035,Sara Cojocaru,P004,3,01 Dec 2025,Italy
+ORD-1056,Sara Cojocaru,P005,4,not a date,Germany
+ORD-1067,,P002,6,14.03.2025,Romania
+ORD-1085,Mihai Ionescu,P004,,22.03.2025,Spain
+ORD-1009,Maria Popescu,P009,4,2025-10-15, France  
+ORD-1102,Sara Cojocaru,P003,3,20.03.2025,France
+ORD-1041,  VLAD MARIN ,P007,6,2025-02-24,Italy
+ORD-1032,Ioana Dumitru,P009,6,2025-05-17,Romania
+ORD-1010,Ana Pop,P002,9,2025-12-01,Romania
+ORD-1066,Elena Radu,P007,5,16.10.2025,Spain
+ORD-1070,Ioana Dumitru,P007,2,17.01.2025,Spain
+ORD-1046,Andrei Muresan,p009,3,2025-05-18,Spain
+ORD-1014,Radu Toma,P008,1,09/02/2025,Italy
+ORD-1099,Vlad Marin,P008,5,10 Apr 2025,Romania
+ORD-1047,Ana Pop,P003,4,19.11.2025,France
+ORD-1025,Ana Pop,P007,1,2025-04-15,Germany
+ORD-1078,Maria Popescu,P005,1,22.02.2025, Germany  
+ORD-1048,Maria Popescu,P009,2,05/09/2025,Spain
+ORD-1002,Paul Stan,P002,1,2025-09-07,Spain
+ORD-1100,Ana Pop,P008,4,27/02/2025,France
+ORD-1087,Elena Radu,P010,6,2025-09-21,Romania
+ORD-1092,Sara Cojocaru,P009,6,03.09.2025,Romania
+ORD-1024,Maria Popescu,P009,4,04/07/2025,Italy
+ORD-1090,Mihai Ionescu,P006,4,02/09/2025,Italy
+ORD-1074,Sara Cojocaru,P009,5,,Germany
+ORD-1060,Elena Radu,P008,2,14 Dec 2025,Germany
+ORD-1095,Ana Pop,P005,6,2025-11-07,Spain
+ORD-1075,Maria Popescu,P002,5,2025-07-17,Italy
+ORD-1012,Paul Stan,P003,4,02 Jul 2025,
+ORD-1006,Ioana Dumitru,P003,2,04/09/2025,italy
+ORD-1076,Andrei Muresan,P004,2,24/12/2025,France
+ORD-1013,Sara Cojocaru,P002,0,2025-06-23,Spain
+ORD-1036,Vlad Marin,P005,2,20 Dec 2025,France
+ORD-1016,Maria Popescu,P005,1,2025-08-12,France
+ORD-1055,Vlad Marin,P009,2,17.12.2025,Spain
+ORD-1068,Ana Pop,P005,3,20.02.2025,Romania
+ORD-1043,Radu Toma,P010,6,05/06/2025,Italy
+ORD-1101,Ioana Dumitru,P008,2,03/04/2025,Italy
+ORD-1029,Vlad Marin,P002,4,2025-08-10,Italy
+ORD-1064,Andrei Muresan,P002,1,2025-05-09,Romania
+ORD-1065,Ioana Dumitru,P003,4,27 Nov 2025,Germany
+ORD-1107,Ana Pop,P004,3,2025-06-03,France
+ORD-1010,Elena Radu,p004,1,10/10/2025,Germany
+ORD-1021,Ana Pop,P004,5,2025-03-09,Italy
+ORD-1091,Andrei Muresan,p009,3,15.01.2025,Italy
+ORD-1016,Maria Popescu,P005,1,2025-08-12,France
+ORD-1051,Sara Cojocaru,P006,5,26.08.2025,
+ORD-1072,Sara Cojocaru,P005,3,17/08/2025,Germany
+ORD-1062,Ana Pop,P006,5,15.08.2025,france
+ORD-1086,Maria Popescu,P010,6,2025-08-05,France
+ORD-1031,Sara Cojocaru,P004,2,18 Dec 2025, France  
+ORD-1110,Sara Cojocaru,P007,2,26 Jun 2025,France
+ORD-1034,Radu Toma,P004,-2,24.07.2025,Germany
+ORD-1084,Maria Popescu,P003,1,2025-07-01,Spain
+ORD-1033,Paul Stan,P003,5,25/09/2025,Germany
+ORD-1039,Paul Stan,P008,two,13.02.2025,Romania
+ORD-1096,Paul Stan,P003,6,2025-12-23,France
+ORD-1044,Ana Pop,P003,6,04/11/2025,Romania
+ORD-1054,Radu Toma,P009,2,09/12/2025,Spain
+ORD-1061,Paul Stan,P007,2,2025-06-11,Italy
+ORD-1022,Maria Popescu,P003,3,31/02/2025,Spain
+ORD-1017,Vlad Marin,P002,2,05.05.2025,Romania
+ORD-1108,Mihai Ionescu,P010,4,2025-05-28,France
+ORD-1045,Maria Popescu,P003,2,2025-01-09,Germany
+ORD-1063,Paul Stan,P007,5,17 May 2025,Spain
+ORD-1037,Paul Stan,P008,1,2025-04-04,France
+ORD-1083,Andrei Muresan,P004,1,09.02.2025,Spain
+ORD-1018,  MARIA POPESCU ,P007,1,2025-03-15,Italy
+ORD-1097,Elena Radu,P010,4,2025-01-16,Romania
+ORD-1079,Ioana Dumitru,P009,2,2025-12-10,Spain
+ORD-1058,Mihai Ionescu,P005,6,2025-11-22,Germany
+ORD-1053,Vlad Marin,P009,1,2025-02-15,Spain
+ORD-1094,Vlad Marin,P004,4,16 Feb 2025,Italy
+ORD-1007,Elena Radu,P009, 3 ,2025-10-21,Romania
+ORD-1011,Vlad Marin,P006,5,04/02/2025,France
+ORD-1093,Ioana Dumitru,P008,3,24.04.2025,Romania
+ORD-1027,Paul Stan,P002,1,2025-02-28,Spain
+ORD-1109,Ana Pop,P002,6,08 Mar 2025,France
+ORD-1071,Elena Radu,P002,-2,07 Mar 2025,France
+ORD-1052,Ana Pop,P009,2,02.05.2025,Germany
+ORD-1081,Sara Cojocaru,P006,2,2025-01-10,France
+ORD-1098,Andrei Muresan,P002,3,2025-12-17,Italy
+ORD-1104,Maria Popescu,P008,2,16/01/2025,Romania
+ORD-1004,  MIHAI IONESCU ,P010,6,19 Nov 2025,Germany
+ORD-1061,Paul Stan,P007,2,2025-06-11,Italy
